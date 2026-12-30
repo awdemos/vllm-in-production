@@ -1,0 +1,18 @@
+# Keep full books and manuscripts out of the public repo
+*.pdf
+*.epub
+*.mobi
+*.kpf
+/book.md
+/manuscript/
+/manuscripts/
+/chapters/
+/Book.txt
+
+# Build and OS noise
+__pycache__/
+*.pyc
+.DS_Store
+target/
+build/
+dist/
