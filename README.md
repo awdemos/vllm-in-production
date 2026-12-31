@@ -1,5 +1,7 @@
 # vLLM in Production
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/awdemos)
+
 by [Andrew White](https://leanpub.com/u/andrewwhitezFOqriaaaLwkjR9KYVqPsA)
 
 ![Cover of vLLM in Production](assets/cover.jpg)
